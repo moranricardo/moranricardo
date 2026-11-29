@@ -1,4 +1,4 @@
-# PRISMA GLOBAL REPORT V2.1 - Sun Nov 29 04:21:05 UTC 2026
+# PRISMA GLOBAL REPORT V2.1 - Sun Nov 29 14:41:06 UTC 2026
 | Repositorio | Estado | Acción Recomendada |
 |---|---|---|
 | moranricardo/moranricardo | 🟢 OK P1 | Revisar *.sh/*.py, eliminar hardcoded termux |
